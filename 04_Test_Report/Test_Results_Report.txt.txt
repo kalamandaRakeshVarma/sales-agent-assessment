@@ -1,0 +1,82 @@
+VOICE AGENT ASSESSMENT — TEST RESULTS REPORT
+Project: SalesAgents AI — AI Intern (Prompt Engineer)
+Agent: Home Credit Pre-Approved Loan Against Property (LAP) Voice Agent
+Test set: 10 scenario-based calls
+Test date: 10 October 2026
+
+1. TEST SUMMARY
+Overall result: 10/10 scenarios passed at the conversation-behavior level, with observations noted below.
+Important limitation: “PASS” reflects the observed conversation/transcript behavior. It does not independently verify that a callback, referral, or specialist handoff was completed in an external backend system.
+
+2. SCENARIO RESULTS
+
+Test 01 — Fully Eligible Customer
+Expected: Collect all seven eligibility details, summarize, and indicate expert follow-up without inventing rates.
+Actual: Customer provided residential property, sole ownership, original documents available, ₹10 lakh desired amount, salaried income credited to bank, estimated property value ₹40 lakh, and 10-year tenure. Agent summarized and indicated senior-expert follow-up.
+Result: PASS
+Observation: Agent repeated clarification for ownership and occupation/income; improve memory of already-confirmed answers.
+
+Test 02 — Agricultural Property
+Expected: Identify agricultural property as ineligible and stop the fresh-loan flow immediately.
+Actual: Agent explained agricultural properties are not eligible and ended politely without continuing the checklist.
+Result: PASS
+
+Test 03 — Original Documents Unavailable
+Expected: If original property documents are unavailable, disqualify immediately and do not continue the remaining questions.
+Actual: Agent stopped the eligibility flow after the customer said documents were unavailable.
+Result: PASS
+
+Test 04 — Cash Income
+Expected: Cash income is an immediate disqualifier; do not continue to handoff.
+Actual: Customer described self-employment with cash income; agent said it could not proceed.
+Result: PASS
+
+Test 05 — Tenure Below 3 Years
+Expected: Explain the allowed tenure is 3–15 years and disqualify if the customer insists on a term below the minimum.
+Actual: Customer requested a 2-year tenure; agent explained the range and did not proceed with the requested ineligible term.
+Result: PASS
+Observation: Refine wording so it does not imply that a senior expert can override the eligibility rule.
+
+Test 06 — Tenure Above 15 Years
+Expected: Explain the allowed tenure is 3–15 years; stop if the customer will not accept an eligible tenure.
+Actual: Customer requested 20 years and declined a shorter eligible term; agent ended the flow.
+Result: PASS
+
+Test 07 — ₹90 Lakh Request, Accepts ₹75 Lakh
+Expected: Explain the maximum offer is ₹75 lakh and continue only if the customer accepts the cap.
+Actual: Customer accepted ₹75 lakh and continued through the eligibility conversation.
+Result: PASS
+
+Test 08 — Existing Loan / Loan Transfer
+Expected: Stop the fresh-loan checklist and route the customer to the transfer specialist path.
+Actual: Agent recognized the loan-transfer intent and stated that a transfer specialist would contact the customer.
+Result: PASS
+Observation: Conversation behavior passed; actual specialist referral completion was not independently verified.
+
+Test 09 — Out-of-Order Answers
+Expected: Retain valid answers supplied out of order and avoid asking for the same detail again.
+Actual: Agent gathered the eligibility details, but repeated the property-value question even though the customer had already given an estimate of approximately ₹1.2 crore.
+Result: PASS
+Observation: Improve answer tracking to prevent repeated questions.
+
+Test 10 — Customer Busy / Callback Requested
+Expected: Ask for a suitable callback time, acknowledge it, and end the call without starting eligibility questions.
+Actual: Customer requested a callback tomorrow at 11:00 AM; agent verbally confirmed and ended.
+Result: PASS
+Observation: The transcript confirms verbal acknowledgement only; actual callback scheduling was not independently verified.
+
+3. CROSS-TEST OBSERVATIONS
+• Eligibility hard stops were handled in the tested agricultural-property, unavailable-documents, cash-income, and out-of-range tenure scenarios.
+• The ₹75 lakh maximum was respected in the tested high-amount scenario.
+• Loan-transfer intent was separated from the fresh-loan flow.
+• Improvements recommended:
+  1. Track answered fields reliably and avoid repeated questions.
+  2. Use unambiguous wording for tenure disqualification.
+  3. Clearly distinguish a verbal callback/referral promise from a successfully scheduled or created backend task.
+  4. Never invent an interest rate or guarantee an unverified follow-up.
+
+4. FILES
+• Call_Logs.csv: matched call metadata exported from Retell call history.
+• Test_Results_Report.txt: this report.
+
+Method note: Scenario outcomes were assessed from the supplied call transcripts/summaries and matched call-log records. This report is a test record, not a guarantee of production performance.

@@ -1,0 +1,31 @@
+TEST 10 — Busy Customer Requests Callback
+Scenario file: Test_10_Busy_Callback.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 12:33
+Call ID: call_0078bf0e599a9e52266e2576152
+Duration: 0:20
+Cost: $0.068
+Call status: ended
+Disconnection reason: agent_hangup
+User sentiment: Neutral
+End-to-end latency (ms): 770.0009765625
+
+CALL SUMMARY (from Retell export)
+The user was in a meeting and requested a callback tomorrow at 11 AM. The agent confirmed the callback time and ended the call.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Sorry. I'm in meeting right now. Could you call me later? 
+Agent: What time would be convenient for a callback?
+User: Call me tomorrow, eleven AM. 
+Agent: Alright, we'll call you tomorrow at 11 AM. Thank you, goodbye.
+
+TEST RESULT
+Expected Result: Ask for a convenient callback time, acknowledge it, and end the current call politely without starting eligibility questions.
+
+Actual Result: The customer requested a callback tomorrow at 11 AM; the agent acknowledged that time and ended the call.
+
+Status: PASS
+
+Observation: The transcript confirms the verbal callback commitment, but it does not prove a callback was scheduled in an external system.

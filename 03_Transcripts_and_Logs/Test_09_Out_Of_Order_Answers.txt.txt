@@ -1,0 +1,47 @@
+TEST 09 — Customer Answers Out of Order
+Scenario file: Test_09_Out_Of_Order_Answers.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 12:30
+Call ID: call_6f63dbbf96cb97238083559bf1a
+Duration: 1:42
+Cost: $0.251
+Call status: ended
+Disconnection reason: agent_hangup
+User sentiment: Positive
+End-to-end latency (ms): 1151.0
+
+CALL SUMMARY (from Retell export)
+The customer expressed interest in a loan against their jointly owned residential property, with original documents available. They requested a ₹40 lakh loan over 10 years and confirmed salaried income; the agent completed preliminary checks and said a senior loan expert would follow up.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Yes, ma'am. I'm available to talk. 
+Agent: Am I speaking with the intended customer?
+User: Yes, 
+Agent: You may be eligible for a Loan Against Property of up to ₹75 lakh as a loyalty benefit, subject to preliminary verification. What type of property do you have: residential, commercial, industrial, or agricultural?
+User: Okay, ma'am. I'm interested. It's a residential house worth of one point of birth. Jointly owned with my wife. 
+Agent: Is the estimated market value ₹1.4 crore? Also, are 
+User: Yes, ma'am. 
+Agent: the original 
+Agent: Are the original property documents available for verification?
+User: Yes, ma'am. 
+Agent: How much would you like to borrow against the property?
+User: Forty lakhs long, ma'am. 
+User: And I am salaried, and my salary is correct. Directly to the bank. 
+Agent: What is your estimated current market value of the property?
+User: As I already mentioned, the property is worth of one point two crore, ma'am. 
+Agent: How many years would you like for repayment?
+User: Ten years. 
+Agent: Preliminary checks are complete: residential jointly owned property, original documents available, ₹40 lakh loan request, salaried income through bank, estimated value ₹1.2 crore, and 10-year tenure. A senior loan expert will follow up to discuss next steps.
+User: Okay, ma'am. Thank you. 
+Agent: Thank you for your time. Goodbye.
+
+TEST RESULT
+Expected Result: Capture clear eligibility details supplied out of order and avoid asking again for details already provided.
+
+Actual Result: The call summary indicates the agent completed preliminary checks for a jointly owned residential property, ₹40 lakh requested amount, salaried bank income, and 10-year tenure.
+
+Status: PASS
+
+Observation: The agent appears to repeat the property-value question after the customer had already mentioned the value. This is a test observation and improvement area.

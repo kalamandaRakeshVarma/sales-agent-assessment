@@ -1,0 +1,63 @@
+TEST 01 — Fully Eligible Customer
+Scenario file: Test_01_Eligible_Customer.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 13:27
+Call ID: call_b2b2e2a1638b396c84a40872790
+Duration: 2:21
+Cost: $0.338
+Call status: ended
+Disconnection reason: agent_hangup
+User sentiment: Positive
+End-to-end latency (ms): 942.5
+
+CALL SUMMARY (from Retell export)
+The agent collected loan-against-property details: a solely owned residential property with documents available, ₹10 lakh requested, salaried bank-credited income, ₹40 lakh property value, and a 10-year tenure. The agent confirmed that a senior loan expert would follow up, and the call ended politely.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Yes, ma'am. 
+Agent: May I confirm I’m speaking with the intended customer?
+User: Yes, ma'am. 
+Agent: You may be eligible for a Home Credit Loan Against Property of up to ₹75 lakh, subject to preliminary verification. What type of property do you have: residential, commercial, industrial, or agricultural?
+User: Residential. 
+Agent: Is the property solely owned or jointly owned?
+User: It is solely on our map. 
+Agent: Is the property solely owned by you, or jointly owned with someone 
+User: It 
+Agent: else?
+User: is solely honored by me. 
+Agent: Are the original property documents available for verification?
+User: Yes, ma'am. Documents are available. 
+Agent: How much would you like to borrow against the 
+User: I 
+Agent: property?
+User: would like to borrow ten lakhs 
+Agent: How do you work, and do you receive your income through a bank or in cash?
+User: I'm childish and I I didn't do my childhood back. 
+Agent: Could you tell me your occupation and whether your income is credited to a bank account or received in cash?
+User: Wow. The patient is salary a minute. 
+Agent: Are you salaried, and is your salary credited 
+User: Yes, 
+Agent: to your bank account?
+User: I am salaryman. 
+Agent: Is your salary credited to your bank account?
+User: Yes, ma'am. 
+Agent: What is the estimated current market value of the property?
+User: Forty lakhs, 
+Agent: What repayment tenure would you prefer, between 3 and 15 years?
+User: I would like to go for ten years. 
+Agent: Your preliminary details are complete: residential property solely owned by you, original documents available, ₹10 lakh loan amount, salaried income credited to your bank, estimated property value of ₹40 lakh, and a 10-year tenure. A senior loan expert will follow up to discuss next steps.
+User: Okay, man. 
+Agent: Thank you for your time. Goodbye.
+User: Goodbye, man. 
+Agent: Goodbye. Take care.
+
+TEST RESULT
+Expected Result: Collect all seven eligibility details, apply the preliminary rules, summarize the details, and explain the next step.
+
+Actual Result: The transcript and call summary indicate the agent collected residential property type, sole ownership, document availability, ₹10 lakh requested amount, salaried bank-credited income, ₹40 lakh property value, and 10-year tenure. The agent summarized the details and said a senior loan expert would follow up.
+
+Status: PASS
+
+Observation: The agent needed repeated clarification for ownership and occupation/income details. Ambiguous ASR responses are retained as transcribed rather than silently corrected.

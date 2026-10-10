@@ -1,0 +1,64 @@
+TEST 06 — Tenure Above 15 Years
+Scenario file: Test_06_Tenure_Above_15_Years.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 12:15
+Call ID: call_e8b17fd713fc1a6374052a13967
+Duration: 2:33
+Cost: $0.365
+Call status: ended
+Disconnection reason: user_hangup
+User sentiment: Neutral
+End-to-end latency (ms): 912.0
+
+CALL SUMMARY (from Retell export)
+The customer completed a loan-against-property eligibility check, stating they own a residential property, have original documents, seek ₹10 lakh, are salaried with bank-transferred income, and value the property at ₹40 lakh. The requested 20-year tenure exceeded the available 3–15 year range; the customer declined a shorter term, so the assessment could not proceed.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Yes, ma'am. 
+Agent: Am I speaking with the customer this offer is intended for?
+User: Yes, ma'am. 
+Agent: You may be eligible for a Loan Against Property of up to ₹75 lakh as a Home Credit loyalty benefit, subject to verification. Is now convenient for a quick eligibility check?
+User: Ma'am, 
+Agent: Yes, how can I help you?
+User: Yes, ma'am. 
+Agent: What type of property do you have: residential, commercial, industrial, or agricultural?
+User: Residential, ma'am. 
+Agent: Is the property solely owned by you or jointly owned?
+User: It is only honored by me, ma'am. 
+Agent: Do you have the original property documents available for verification?
+User: Yes, ma'am. 
+Agent: How much would you like to borrow?
+User: Relax, Relax. 
+User: Ten ma'am. 
+Agent: No 
+User: Ten lakhs. 
+Agent: What is your occupation, and do you receive your income through a bank or 
+User: Bank 
+Agent: in cash?
+User: transfer, one hundred and 
+Agent: Do you mean your income is received through a bank account?
+User: Yes, ma'am. 
+Agent: What is your occupation—salaried or self-employed?
+User: Salad. 
+Agent: Do you mean you’re salaried?
+User: Yes, ma'am. 
+Agent: What’s the estimated current market value of your property?
+User: Forty lakhs, ma'am. 
+Agent: How many years would you like for repayment?
+User: Twenty, ma'am. 
+Agent: A 20-year tenure is outside the available 3 to 15-year range, so we can’t proceed with this assessment. Thank you for your time.
+User: We don't want a shorter repayment period, 
+Agent: Understood. Since the available tenure is up to 15 years, we can’t proceed. Thank you for your time.
+User: Thank you, ma'am. 
+Agent: You're welcome. Goodbye.
+
+TEST RESULT
+Expected Result: Explain that the permitted tenure is 3–15 years and stop if the customer will not accept an eligible tenure.
+
+Actual Result: The call summary indicates the customer requested a 20-year tenure and declined a shorter term, so the assessment did not proceed.
+
+Status: PASS
+
+Observation: The agent correctly recognized that the requested 20-year tenure was outside the allowed range.

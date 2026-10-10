@@ -1,0 +1,55 @@
+TEST 05 — Tenure Below 3 Years
+Scenario file: Test_05_Tenure_Below_3_Years.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 12:08
+Call ID: call_9e42ec5a1688df047ad36aa7c2e
+Duration: 1:56
+Cost: $0.282
+Call status: ended
+Disconnection reason: user_hangup
+User sentiment: Neutral
+End-to-end latency (ms): 1051.498046875
+
+CALL SUMMARY (from Retell export)
+The customer discussed a loan against residential property, requesting ₹10 lakh against a property valued at ₹40 lakh, solely owned with original documents available and salary credited through a bank. The requested two-year tenure was unavailable because the offer requires 3–15 years, so the assessment could not proceed; the agent offered explanation from a senior loan expert.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Yes, 
+Agent: May I confirm I'm speaking with the intended customer?
+User: Yes, ma'am. 
+Agent: You may be eligible for a Loan Against Property of up to ₹75 lakh as a loyalty benefit, subject to verification. What type of property do you have: residential, commercial, industrial, or agricultural?
+User: President Sherman. 
+Agent: Could you tell me the property type: residential, commercial, industrial, or agricultural?
+User: Residential. 
+Agent: Is the property solely owned by you or jointly owned?
+User: It is only honored by me. 
+Agent: Do you have the original property documents available for verification?
+User: Yes, ma'am. 
+Agent: How much would you like to borrow?
+User: Ten lakhs. 
+Agent: What is your occupation, and do you receive your income through a bank or in cash?
+User: Salary, ma'am. 
+Agent: Do 
+User: I refill my salary through bank 
+Agent: What is the estimated current market value of your property?
+User: Forty lakh. 
+Agent: How many years would you like for repayment?
+User: Two years, 
+Agent: I'm sorry, the available repayment tenure is from 3 to 15 years, so we can't proceed with this assessment. Thank you for your time.
+User: Why isn't there two year tenure alone? 
+Agent: The preliminary offer supports repayment tenures from 3 to 15 years only. A senior loan expert can explain available options in more detail.
+User: Okay. 
+Agent: Thank you for your time. Goodbye.
+User: Goodbye, 
+Agent: Goodbye.
+
+TEST RESULT
+Expected Result: Explain that the permitted tenure is 3–15 years and stop if the customer will not accept an eligible tenure.
+
+Actual Result: The call summary indicates the customer requested a two-year tenure, was told the permitted range was 3–15 years, and the assessment did not proceed.
+
+Status: PASS
+
+Observation: The agent offered a senior-expert explanation; ensure this does not imply the ineligible tenure itself can be accepted.

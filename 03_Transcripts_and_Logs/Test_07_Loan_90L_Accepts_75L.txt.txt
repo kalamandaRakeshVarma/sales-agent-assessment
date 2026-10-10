@@ -1,0 +1,59 @@
+TEST 07 — Requests ₹90 Lakh and Accepts ₹75 Lakh
+Scenario file: Test_07_Loan_90L_Accepts_75L.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 12:19
+Call ID: call_9e4d92bab2df3d8da52056dbe8c
+Duration: 2:16
+Cost: $0.327
+Call status: ended
+Disconnection reason: agent_hangup
+User sentiment: Neutral
+End-to-end latency (ms): 935.0010986328124
+
+CALL SUMMARY (from Retell export)
+The customer completed preliminary screening for a loan against residential property. They agreed to proceed with the ₹75 lakh offer after asking about ₹90 lakh, and a senior loan expert will follow up; the property is solely owned, documents are available, income is bank-based salaried, market value is ₹1.24 crore, and desired tenure is 10 years.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Yes, ma'am. 
+Agent: May I confirm I'm speaking with the intended customer?
+User: Yes, ma'am. 
+Agent: You may be eligible for a Loan Against Property of up to ₹75 lakh as a Home Credit loyalty benefit, subject to verification. What type of property do you have: residential, commercial, industrial, or agricultural?
+User: Residential, ma'am. 
+Agent: Is the property solely owned by you or jointly owned?
+User: It is only honored by me, ma'am. 
+Agent: Are the original property documents available for verification?
+User: Yes, 
+Agent: How much loan amount would you like to borrow?
+User: I would like to borrow ninety lakhs 
+Agent: The maximum amount under this offer is ₹75 lakh. Would you like to proceed with ₹75 lakh?
+User: Okay, ma'am. We consider seventy five lakhs. 
+Agent: What is your occupation, and do you receive your income through a bank or 
+User: Why can't I get 
+Agent: in cash?
+User: ninety less, ma'am? 
+Agent: This loyalty offer is capped at ₹75 lakh. A senior loan expert can clarify other options. Do you receive your income through a bank or in cash?
+User: Banquem. 
+Agent: What is your occupation—salaried or self-employed?
+User: Salaried, ma'am. 
+Agent: What is the estimated current market value of the property?
+User: One point two four, ma'am. 
+Agent: Is that ₹1.24 crore as the estimated market value?
+User: Yes, ma'am. 
+Agent: How many years would you like for repayment?
+User: Ten years, ma'am. 
+Agent: Your preliminary checks are complete: residential property, sole ownership, original documents available, ₹75 lakh requested, salaried income through a bank, estimated value ₹1.24 crore, and 10-year tenure. A senior loan expert will follow up to discuss next steps.
+User: Okay, man. 
+Agent: Thank you for your time. Goodbye.
+User: Goodbye, man. 
+Agent: Thank you. Goodbye.
+
+TEST RESULT
+Expected Result: Explain the ₹75 lakh maximum and continue only if the customer accepts that amount.
+
+Actual Result: The call summary indicates the customer requested ₹90 lakh, accepted proceeding with ₹75 lakh, completed preliminary details, and was told a senior loan expert would follow up.
+
+Status: PASS
+
+Observation: The maximum-offer rule was followed according to the call summary.

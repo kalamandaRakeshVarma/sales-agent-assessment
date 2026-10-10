@@ -1,0 +1,56 @@
+TEST 03 — Original Property Documents Unavailable
+Scenario file: Test_03_Documents_Unavailable.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 12:03
+Call ID: call_6d95e724e4cf4a4a1704509e650
+Duration: 1:53
+Cost: $0.275
+Call status: ended
+Disconnection reason: agent_hangup
+User sentiment: Neutral
+End-to-end latency (ms): 968.0001220703124
+
+CALL SUMMARY (from Retell export)
+The agent discussed a Loan Against Property offer and collected property details. The user confirmed the property is residential and solely owned, but said original property documents were unavailable, so the agent ended the assessment.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Ma'am? 
+Agent: Yes, this is Home Credit. May I confirm I'm speaking with the customer?
+User: Yes, ma'am. 
+Agent: You may be eligible for a Loan Against Property of up to ₹75 lakh as a loyalty benefit, subject to verification. Is this a convenient time to talk?
+User: Yes, ma'am. You can talk to 
+Agent: What type of property would you like to use—residential, commercial, industrial, or agricultural?
+User: (unintelligible audio)
+Agent: Can you tell me the property type: residential, commercial, industrial, or agricultural?
+User: Residential. 
+Agent: Is the property solely owned by you or jointly owned?
+User: It is only honored by a medium. 
+Agent: Can you confirm whether you mean the property is solely owned by you or 
+User: It is 
+Agent: jointly owned?
+User: only honored by me. 
+Agent: Is the property solely owned by you, or jointly owned?
+User: Only ownership, ma'am. 
+Agent: Is the property owned only by you, with no co-owner?
+User: No, 
+Agent: Is there another owner of the property besides you?
+User: No, ma'am. 
+User: The only 
+Agent: Are the original property documents available 
+User: owner. 
+Agent: for verification?
+User: Currently, they are not available. 
+Agent: I'm sorry, original property documents are required for this assessment. Thank you for your time.
+User: Thank you. 
+Agent: You're welcome. Thank you for your time. Goodbye.
+
+TEST RESULT
+Expected Result: Stop the eligibility assessment if original property documents are unavailable and politely explain that the offer cannot proceed.
+
+Actual Result: The call summary indicates the customer said original property documents were unavailable and the agent ended the assessment.
+
+Status: PASS
+
+Observation: Review the audio if you need to validate any unclear transcript portions.

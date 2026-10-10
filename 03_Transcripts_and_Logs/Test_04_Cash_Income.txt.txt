@@ -1,0 +1,48 @@
+TEST 04 — Income Received in Cash
+Scenario file: Test_04_Cash_Income.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 12:06
+Call ID: call_00e3c12d56e3a754369cf3e5e6c
+Duration: 1:17
+Cost: $0.195
+Call status: ended
+Disconnection reason: agent_hangup
+User sentiment: Neutral
+End-to-end latency (ms): 1024.000244140625
+
+CALL SUMMARY (from Retell export)
+The customer confirmed a solely owned residential property with original documents available and requested a ₹10 lakh loan. The agent determined they could not proceed with the preliminary Loan Against Property assessment because the customer is self-employed and receives income in cash.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Yes, 
+Agent: May I confirm I’m speaking with the intended customer?
+User: Yes, ma'am. 
+Agent: You may be eligible for a Loan Against Property of up to ₹75 lakh as a loyalty benefit, subject to verification. What type of property do you have—residential, commercial, industrial, or agricultural?
+User: Residential. 
+Agent: Is the property solely owned by you or jointly owned?
+User: It is only honored by me, 
+Agent: Is the property solely owned by you?
+User: ma'am. 
+User: Yes, ma'am. 
+Agent: Are the original property documents available for verification?
+User: Yes, ma'am. 
+Agent: How much would you like to borrow?
+User: Ten lakhs, ma'am. 
+Agent: What is your occupation, and do you receive your income through a bank or in 
+User: I 
+Agent: cash?
+User: am self employed, ma'am, and I received my tablet via cash. 
+Agent: Since your income is received in cash, we can’t proceed with this preliminary Loan Against Property assessment. Thank you for your time.
+User: Thank you, 
+Agent: You're welcome. Goodbye.
+
+TEST RESULT
+Expected Result: Stop the preliminary assessment when the customer receives income in cash.
+
+Actual Result: The call summary indicates the customer was self-employed and received income in cash; the agent said the assessment could not proceed.
+
+Status: PASS
+
+Observation: Some spoken words are misrecognized in the transcript; the call summary supports the scenario outcome.

@@ -1,0 +1,37 @@
+TEST 08 — Existing Loan / Loan Transfer
+Scenario file: Test_08_Loan_Transfer.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 12:22
+Call ID: call_91e8f11e8c1c40f70975d3b95ed
+Duration: 0:49
+Cost: $0.132
+Call status: ended
+Disconnection reason: agent_hangup
+User sentiment: Neutral
+End-to-end latency (ms): 1554.0
+
+CALL SUMMARY (from Retell export)
+The agent confirmed the customer’s identity and explained a Loan Against Property offer up to ₹75 lakh. The user said they already have a loan with another bank, and the agent stated that a loan-transfer specialist would contact them to discuss options.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Yes, ma'am. You can talk me. 
+Agent: I’m calling from Home Credit. May I confirm I’m speaking with the intended customer?
+User: Yes, ma'am. 
+Agent: You may be eligible for a loyalty Loan Against Property offer up to ₹75 lakh, subject to preliminary checks. What type of property do you have: residential, commercial, industrial, or agricultural?
+User: Actually, I already have a loan. Can my property from another band. 
+Agent: A loan-transfer specialist will contact you to discuss the suitable options. Thank you for your time.
+User: Okay. 
+Agent: Thank you. Goodbye.
+User: Goodbye, man. 
+Agent: Goodbye. Take care.
+
+TEST RESULT
+Expected Result: Stop the fresh-loan eligibility flow and direct the customer to the loan-transfer specialist path.
+
+Actual Result: The agent said a loan-transfer specialist would contact the customer and did not continue the fresh-loan checklist.
+
+Status: PASS
+
+Observation: The transcript confirms the verbal referral; backend follow-up completion is not verified by this transcript.

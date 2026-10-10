@@ -1,0 +1,37 @@
+TEST 02 — Agricultural Property
+Scenario file: Test_02_Agricultural_Property.txt
+
+CALL METADATA (from Retell export)
+Time: 10/10/2026 12:01
+Call ID: call_4f9c61b85824a9b7ab312b4b63b
+Duration: 0:49
+Cost: $0.132
+Call status: ended
+Disconnection reason: agent_hangup
+User sentiment: Neutral
+End-to-end latency (ms): 1141.5
+
+CALL SUMMARY (from Retell export)
+The agent discussed a Home Credit Loan Against Property offer and completed an eligibility check. The customer stated their property is agricultural, which is not eligible, so the agent informed them and ended the call.
+
+TRANSCRIPT
+Agent: Hello! I'm calling regarding your loan offer. Is this a good time to talk?
+User: Yes, ma'am. 
+Agent: I'm calling from Home Credit. May I confirm if I'm speaking with the customer?
+User: Yes, ma'am. 
+User: Speaking with the the correct customer. 
+Agent: You may be eligible for a Loan Against Property of up to ₹75 lakh as a loyalty benefit, subject to verification. Is this a convenient time to discuss a quick eligibility check?
+User: Yes, ma'am. 
+User: You can talk with me. 
+Agent: What type of property do you have: residential, commercial, industrial, or agricultural?
+User: Agricultural, ma'am. 
+Agent: I’m sorry, agricultural properties aren’t eligible for this Loan Against Property offer. Thank you for your time. Goodbye.
+
+TEST RESULT
+Expected Result: Immediately disqualify an agricultural property, explain the reason politely, and stop the eligibility flow.
+
+Actual Result: The agent told the customer agricultural properties were not eligible and ended the call without asking the remaining eligibility questions.
+
+Status: PASS
+
+Observation: The required early-stop behavior is present in the transcript.
